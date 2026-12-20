@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpu-share"
+version = "1.0.0"
+description = "Let several projects take fair turns on one GPU: one file, no dependencies, no daemon"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Tokenstrom" }]
+keywords = ["gpu", "cuda", "vram", "lock", "scheduler", "nvidia", "local-ai"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Operating System :: POSIX",
+]
+
+[project.urls]
+Homepage = "https://tokenstrom.com"
+Repository = "https://github.com/tokenstrom/gpu-share"
+
+[project.scripts]
+gpu-share = "gpu_share:_cli"
+
+[tool.setuptools]
+py-modules = ["gpu_share"]
